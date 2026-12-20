@@ -1,0 +1,14 @@
+parameter,value,unit,status,source_id,note
+takeoff_weight_crew,186900,kg,published,BEA_FINAL,FE at start-up §1.1
+takeoff_weight_bea_estimate,185757,kg,published,BEA_FINAL,§1.6.5.1; BEA calls it slightly overloaded
+fuel_at_takeoff_bea,93853,kg,published,BEA_FINAL,§1.6.5.1 table note 2
+cg_zero_fuel_and_taxi,54.2,% MAC,published,BEA_FINAL,§1.6.5.2.2; 54.0% required for takeoff
+runway,26R,-,published,BEA_FINAL,§1.10.1 (heading ~260 deg)
+runway_length,4215,m,published,BEA_FINAL,§1.10.1
+runway_width,45,m,published,BEA_FINAL,§1.10.1
+runway_surface,dry,-,published,BEA_FINAL,§1.7.2
+brake_release_from_runway_start,65-85,m,published,BEA_FINAL,§1.12.1 note
+wind_metar_1442,090/04,deg/kt,published,BEA_FINAL,§1.7.2 -> tailwind on 26R
+wind_atc_clearance,090/08,deg/kt,published,BEA_FINAL,§1.9.2.4 at 14:42:17
+temperature,19,degC,published,BEA_FINAL,§1.7.2
+qnh,1008,hPa,published,BEA_FINAL,§1.7.2

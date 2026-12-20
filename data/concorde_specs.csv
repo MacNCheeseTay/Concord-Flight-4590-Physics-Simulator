@@ -1,0 +1,17 @@
+parameter,value,unit,status,source_id,note
+max_structural_takeoff_weight,185070,kg,published,BEA_FINAL,§1.6.5.1 and §1.6.6
+max_taxi_weight,186880,kg,published,BEA_FINAL,§1.6.6
+empty_weight,78700,kg,published,AEROSPACEWEB,secondary source; 173500 lb
+max_internal_fuel,95680,kg,published,AEROSPACEWEB,secondary source; 210940 lb
+wing_area,358.22,m^2,published,AEROSPACEWEB,3856 ft^2 (often quoted as 358.25)
+wingspan,25.56,m,published,AEROSPACEWEB,83.83 ft
+length,62.10,m,published,AEROSPACEWEB,203.75 ft
+height,11.40,m,published,AEROSPACEWEB,37.42 ft
+engine_count,4,-,published,AEROSPACEWEB,Rolls-Royce/SNECMA Olympus 593
+thrust_takeoff_reheat_per_engine,169.2,kN,published,HERITAGE_OLY,Mk610; 38050 lbf with reheat
+thrust_takeoff_reheat_total,677.2,kN,published,AEROSPACEWEB,152200 lbf with afterburner
+thrust_dry_per_engine,139.4,kN,published,HERITAGE_OLY,31350 lbf (variant list on same page says 32000 lbf / 142 kN)
+engine_dry_mass,3175,kg,published,HERITAGE_OLY,per engine
+V1_af4590,150,kt,published,BEA_FINAL,crew-selected §1.1
+VR_af4590,198,kt,published,BEA_FINAL,crew-selected §1.1; calculated VR at MSTOW 199 kt (§1.6.6)
+V2_af4590,220,kt,published,BEA_FINAL,§1.1 and §1.6.6

@@ -1,0 +1,22 @@
+fdr_generated_time_s,clock_utc_derived,event,cas_kt,radio_alt_ft,eng1_N2_pct,eng2_N2_pct,representative,source_id
+97585,14:42:54.5,100 kt callout,100,,,,yes,BEA_FINAL
+97595,14:43:04.5,1 s after V1 callout,151,,,,yes,BEA_FINAL
+97598,14:43:07.5,,,,102.54,,yes,BEA_FINAL
+97604,14:43:13.5,flames reported by controller,188,,,,yes,BEA_FINAL
+97606,14:43:15.5,,,,98.58,,yes,BEA_FINAL
+97607,14:43:16.5,,,,,73.30,yes,BEA_FINAL
+97614,14:43:23.5,radio altitude positive (liftoff),201,6,74.77,,yes,BEA_FINAL
+97615,14:43:24.5,engine fire warning,,,,77.52,yes,BEA_FINAL
+97621,14:43:30.5,gear retraction requested,199,100,,,yes,BEA_FINAL
+97622,14:43:31.5,,,,100.9,,yes,BEA_FINAL
+97623,14:43:32.5,,,,,33.9,yes,BEA_FINAL
+97647,14:43:56.5,gear non-retraction noted,211,182,,13.92,yes,BEA_FINAL
+97665,14:44:14.5,"FO: ""Le Bourget Le Bourget""",208,199,,,yes,BEA_FINAL
+97666,14:44:15.5,,,,81.36,,yes,BEA_FINAL
+97667,14:44:16.5,,,,,12.92,yes,BEA_FINAL
+97673,14:44:22.5,"""negative we're trying for Le Bourget""",181,300,,,no (extreme roll),BEA_FINAL
+97674,14:44:23.5,,,,51.39,,no,BEA_FINAL
+97675,14:44:24.5,,,,,12.30,no,BEA_FINAL
+97677,14:44:26.5,4 s before end of recording,136,459,,,no (extreme roll),BEA_FINAL
+97678,14:44:27.5,,,,42.60,,no,BEA_FINAL
+97679,14:44:28.5,,,,,11.98,no,BEA_FINAL

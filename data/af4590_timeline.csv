@@ -1,0 +1,22 @@
+time_utc,event,cas_kt,radio_alt_ft,status,source_id,note
+14:40:02,line-up clearance,,,published,BEA_FINAL,§1.1
+14:42:17,takeoff clearance (wind 090/8),,,published,BEA_FINAL,§1.1 §1.9.2.4
+14:42:31,PF commences takeoff,,,published,BEA_FINAL,§1.1
+14:42:54.6,"""one hundred knots"" callout",100,,published,BEA_FINAL,CVR
+14:43:03.7,V1 callout,150,,published,BEA_FINAL,CVR; 9 s after 100 kt
+,tyre No 2 destroyed (debris strike); fuel tank 5 ruptured,175,,published,BEA_INTERIM,speed from interim report; no clock time given
+14:43:12.0-14:43:13.0,engine 2 surge / thrust loss,,,published,BEA_INTERIM,§16.9.3
+14:43:12.3-14:43:13.0,engine 1 surge (transient),,,published,BEA_INTERIM,§16.9.4.1; recovered later
+14:43:13,controller reports flames; PF begins rotation,,,published,BEA_FINAL,§1.1
+14:43:20.4,"FE: ""failure engine two""",,,published,BEA_FINAL,CVR
+14:43:22.8,engine fire alarm,,,published,BEA_FINAL,CVR
+14:43:24.8,"""shut down engine two""",,,published,BEA_FINAL,CVR
+14:43:29.3,engine 2 fire handle pulled,,,published,BEA_FINAL,CVR
+14:43:30,captain calls gear retraction,,,published,BEA_FINAL,§1.1
+14:43:42.3,second fire alarm (~12 s),,,published,BEA_FINAL,§1.1
+14:43:56.7,crew notes gear has not retracted,,,published,BEA_INTERIM,§16.10 (final report: 14:43:56)
+14:43:58,third fire alarm until end of flight,,,published,BEA_FINAL,§1.1
+14:43:59,GPWS alarm; trying for Le Bourget,,,published,BEA_FINAL,§1.1
+,engine 1 loss of power,,,published,BEA_FINAL,§1.1 around 14:43:59; engines 3 and 4 thrust drop mentioned in synopsis without time
+14:44:01,rudder switch; ~30 s before impact,,,published,BEA_INTERIM,§16.11
+14:44:31.6,CVR recording ends (impact),,,published,BEA_FINAL,CVR end time

@@ -1,0 +1,8 @@
+parameter,value,unit,status,source_to_use,how_to_get_it
+Kp_potential_lift,,-,ESTIMATE - you fill,POLHAMUS_1966,Polhamus potential-lift constant for an aspect ratio like Concorde's (b^2/S); read off his charts
+Kv_vortex_lift,,-,ESTIMATE - you fill,POLHAMUS_1966,vortex-lift constant from the same charts
+CD0_clean_lowspeed,,-,ESTIMATE - you fill,DRINKWATER_1966 / LEYMAN_1986,zero-lift drag at low speed; ogee-wing flight data is the closest public data
+delta_CD_gear_down,,-,ESTIMATE - you fill,textbook gear-drag method,extra drag of the stuck-down gear; state your method
+alpha_max_takeoff,,deg,ESTIMATE - you fill,LEYMAN_1986 / RECH_LEYMAN_1980,attitude/AoA limit used at rotation; cite where you found it
+thrust_lapse_with_speed,,-,ESTIMATE - you fill,engine references,how takeoff thrust changes with Mach 0 to 0.35
+ground_effect_model,,-,ESTIMATE - you fill,slender-wing ground effect papers,simple multiplier on CL near the ground or none (say which)
