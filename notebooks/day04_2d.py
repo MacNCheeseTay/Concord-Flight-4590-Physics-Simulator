@@ -1,6 +1,6 @@
 import math
 import matplotlib.pyplot as plt #visualization, baseball being thrown and le curve
-
+import numpy as np
 
 
 #a ball falling with air resistance, stepped with Euler.
@@ -30,22 +30,26 @@ x_points = [] #holds every horizontal psoition
 y_points = [] #holds every height 
 
 
-while height >= 0:
-    speed = math.sqrt(velocity_x**2 + velocity_y**2)
-    drag_force_x = 0.5 * air_density * drag_coefficient * area * speed * velocity_x
-    drag_force_y = 0.5 * air_density * drag_coefficient * area * speed * velocity_y
-    acceleration_x = -drag_force_x / mass
-    acceleration_y = -gravity - drag_force_y / mass
-    time +=dt
+# x, y, vx, vy packed together
+state = np.array([0.0, 0.0, velocity_x, velocity_y])
 
-    #euler updates 
-    x_points.append(horizontal_position)
-    y_points.append(height)
+while state[1] >= 0:             # state[1] is height
+    x, y, vx, vy = state         # unpack so the math stays readable
+    x_points.append(x)
+    y_points.append(y)
 
-    horizontal_position = horizontal_position + velocity_x * dt
-    height = height + velocity_y * dt
-    velocity_x = velocity_x + acceleration_x * dt
-    velocity_y = velocity_y + acceleration_y * dt
+    speed = math.sqrt(vx**2 + vy**2)
+    drag = 0.5 * air_density * drag_coefficient * area * speed
+    ax = -drag * vx / mass
+    ay = -gravity - drag * vy / mass
+
+    # how fast each of the 4 is changing
+    rates = np.array([vx, vy, ax, ay])
+    state = state + rates * dt   # one euler step, all 4 at once
+    time += dt
+
+# unpack the final values so your prints still work
+horizontal_position, height, velocity_x, velocity_y = state
 
 
 print(f"distance = {horizontal_position:.2f} m") #distance traveled 
