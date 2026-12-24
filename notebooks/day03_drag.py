@@ -23,15 +23,10 @@ while time < t_end - 1e-12:
     height = height + velocity * dt    # Euler: new position uses OLD velocity
     velocity = velocity + acceleration * dt    # Euler: new velocity uses acceleration
     time = time + dt
-    print(velocity)
     step +=1
     if step % 1000 == 0:
         print(f"t = {time:4.1f} s | v = {velocity:8.4f} m/s")
 
-exact_y = 100.0 - 0.5 * gravity * t_end**2
-print(f"Euler   y({t_end}) = {height:.3f} m")
-print(f"Exact   y({t_end}) = {exact_y:.3f} m")
-print(f"Error              = {abs(height - exact_y):.3f} m")
 
 print("-" * 40)
 print(f"Final velocity    = {velocity:.4f} m/s")

@@ -12,6 +12,7 @@ mass = 1.0 #in kilograms
 air_density = 1.225 #per cubic meter (which is how thick air is at sea level)
 drag_coefficient = 0.47
 area = 0.05 #square meters
+area = 0.05 #square meters
 launch_speed = 30.0 #m/s
 launch_angle = math.radians(45)
 horizontal_position = 0.0 
